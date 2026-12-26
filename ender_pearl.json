@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "magicvillage:magic_essence",
+    "magicvillage:magic_essence",
+    "magicvillage:magic_essence",
+    "magicvillage:magic_essence",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "minecraft:ender_pearl",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AEA",
+    " G ",
+    " G "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "E": "magicvillage:magic_essence",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "magicvillage:sky_key",
+    "count": 1
+  }
+}

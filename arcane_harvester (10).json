@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IHI",
+    "ERE",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "H": "minecraft:iron_hoe",
+    "E": "magicvillage:magic_essence",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "magicvillage:arcane_harvester",
+    "count": 1
+  }
+}

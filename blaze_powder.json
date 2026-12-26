@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "magicvillage:magic_essence",
+    "magicvillage:magic_essence",
+    "minecraft:gunpowder",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "minecraft:blaze_powder",
+    "count": 2
+  }
+}

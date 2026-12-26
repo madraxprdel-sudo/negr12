@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "magicvillage",
+  "version": "0.1.0",
+  "name": "Magic Village",
+  "description": "Villager families, friendship, quests, magic travel and a Sky Realm.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.magicvillage.MagicVillage"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

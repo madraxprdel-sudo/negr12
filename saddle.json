@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "LEL",
+    "I I"
+  ],
+  "key": {
+    "L": "minecraft:leather",
+    "E": "magicvillage:magic_essence",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "minecraft:saddle",
+    "count": 1
+  }
+}

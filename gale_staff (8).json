@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " FE",
+    " SF",
+    "S  "
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "E": "magicvillage:magic_essence",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "magicvillage:gale_staff",
+    "count": 1
+  }
+}
