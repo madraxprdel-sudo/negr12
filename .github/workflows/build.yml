@@ -1,0 +1,23 @@
+name: Build mod
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - name: Build with the official Fabric template
+        run: |
+          git clone --depth 1 -b 26.2 https://github.com/FabricMC/fabric-example-mod tpl
+          rm -rf tpl/src
+          cp -r src tpl/src
+          cd tpl
+          chmod +x gradlew
+          ./gradlew build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: magic-village-jar
+          path: tpl/build/libs/*.jar
